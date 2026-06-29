@@ -17,5 +17,6 @@ public class FilterCardGroupRequest {
     private String name;
     private String cardGroupId;
     private String searchText;
+    private String type;
 
 }
