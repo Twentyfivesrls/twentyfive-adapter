@@ -22,6 +22,14 @@
         </repository>
     </distributionManagement>
 
+    <repositories>
+        <repository>
+            <id>github</id>
+            <name>GitHub Twentyfivesrls Apache Maven Packages</name>
+            <url>https://maven.pkg.github.com/Twentyfivesrls/*</url>
+        </repository>
+    </repositories>
+
 
     <name>twentyfive-adapter</name>
     <description>twentyfive-adapter</description>
