@@ -16,5 +16,6 @@ public class FilterCardGroupRequest {
     private LocalDateTime toDate;
     private String name;
     private String cardGroupId;
+    private String searchText;
 
 }
