@@ -35,6 +35,6 @@ public class Card {
 
     private String type;
     private String tournamentName;
-    private Integer voucherAmount;
+    private Double voucherAmount;
     private Integer tournamentPosition;
 }

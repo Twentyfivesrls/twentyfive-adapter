@@ -10,5 +10,5 @@ import lombok.NoArgsConstructor;
 public class TransactionDto {
     private String idCard;
     private String note;
-    private Integer amount;
+    private Double amount;
 }

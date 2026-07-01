@@ -24,5 +24,5 @@ public class Premio {
     private boolean claimed;
 
     private String note;
-    private Integer points;
+    private Double points;
 }
