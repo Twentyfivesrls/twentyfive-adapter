@@ -25,4 +25,5 @@ public class Premio {
 
     private String note;
     private Double points;
+    private String category;
 }

@@ -5,6 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.util.Date;
+import java.util.List;
 
 @Data
 @AllArgsConstructor
@@ -22,4 +23,5 @@ public class CardGroupDto {
     private int numberOfDaysForPrize; //number of days a user can wait to claim the prize
     private Boolean isActive;
     private int associatedCard;
+    private List<String> categories;
 }

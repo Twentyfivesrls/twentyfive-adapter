@@ -11,4 +11,5 @@ public class TransactionDto {
     private String idCard;
     private String note;
     private Double amount;
+    private String category;
 }
