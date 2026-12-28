@@ -18,5 +18,7 @@ public class FilterCardGroupRequest {
     private String cardGroupId;
     private String searchText;
     private String type;
+    /** Saldo della card: true = esaurito, false = ancora disponibile, null = nessun filtro */
+    private Boolean exhausted;
 
 }

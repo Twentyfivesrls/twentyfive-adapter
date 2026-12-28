@@ -31,10 +31,11 @@ public class Card {
     private int scanNumberExecuted;
     private Date creationDate; //when the card is created
     private Date lastScanDate; //when the card is scanned for the last time
+    private Date updateDate; //when the card is modified for the last time
     public Boolean isActive;
 
-    private String type;
+    private String type; //fidelity | voucher | giftcard
     private String tournamentName;
-    private Double voucherAmount;
+    private Double voucherAmount; //balance: points for vouchers, euros for gift cards
     private Integer tournamentPosition;
 }
